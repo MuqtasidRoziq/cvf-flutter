@@ -1,3 +1,4 @@
+import 'package:apps1/calculator/calculator.dart';
 import 'package:flutter/material.dart';
 import './profilepage.dart';
 
@@ -92,7 +93,7 @@ class _HomePageState extends State<HomePage> {
             SizedBox(height: 20),
             ElevatedButton(onPressed: (){ Navigator.push(context, MaterialPageRoute(builder: (context)=> Profile())); }, child: Text("Profile")),
             SizedBox(height: 20),
-            ElevatedButton(onPressed: (){}, child: Text("calculator"))
+            ElevatedButton(onPressed: (){ Navigator.push(context, MaterialPageRoute(builder :(context) => Calculator(),)); }, child: Text("calculator"))
           ],
         ),
       ),
